@@ -1,0 +1,23 @@
+{
+  "name": "min-stack",
+  "version": "1.0.0",
+  "description": "",
+  "main": "MinStack.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammedzyoud/Min-Stack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mohammedzyoud/Min-Stack/issues"
+  },
+  "homepage": "https://github.com/mohammedzyoud/Min-Stack#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
